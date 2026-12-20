@@ -1,0 +1,1163 @@
+[
+ {
+  "id": "LLM-01",
+  "name": "Codex CLI（コード生成・実装担当）",
+  "category": "開発・実装",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "SceneScope（Cloudflare アプリ構築側）。Kiroween「Graveyard Shift」— Codex 生成、ビルド時テスト 11/11 パス。",
+  "measured": "codex cli（コード生成・実装担当） 開発・実装  scenescope（cloudflare アプリ構築側）。kiroween「graveyard shift」— codex 生成、ビルド時テスト 11/11 パス。name that llm（kaggle）— codex 実装で提出、スコア 0.329。qnx pulsewatch — codex レビューで実バグ3件を修正"
+ },
+ {
+  "id": "LLM-02",
+  "name": "さくらのAI Engine API（Zenn さくらテーマ用）",
+  "category": "開発・実装",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "Zennfes さくらテーマ デモ（メモ3件を1リクエストでJSON化、usage 471/810トークン、約10秒。embeddings 1024次元、類似度0.822–0.860、約3秒）",
+  "measured": "さくらのai engine api（zenn さくらテーマ用） 開発・実装 日本語メモの要約・構造化、埋め込み類似度、zennfes さくらテーマ記事の実証 zennfes さくらテーマ デモ（メモ3件を1リクエストでjson化、usage 471/810トークン、約10秒。embeddings 1024次元、類似度0.822–0.860、約3秒）"
+ },
+ {
+  "id": "LLM-03",
+  "name": "Gemini API（gemini-api CLI ＋ custom.gemini-api コネクタ）",
+  "category": "開発・実装",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "モデル一覧50件（Gemini 4 の4モデル含む）を取得。gemini-4-hydrogen が日本語プロンプトに約8秒で応答（無料枠）",
+  "measured": "gemini api（gemini-api cli ＋ custom.gemini-api コネクタ） 開発・実装 gemini 4 系（argon/carbon/hydrogen/neon）への第二意見・長文処理の委託、画像生成モデルの呼び出し（未検証） モデル一覧50件（gemini 4 の4モデル含む）を取得。gemini-4-hydrogen が日本語プロンプトに約8秒で応答（無料枠）"
+ },
+ {
+  "id": "LLM-04",
+  "name": "DeepSeek V4.1 Flash 1017＋無検閲版（OpenCode経由）",
+  "category": "開発・実装",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "2026-12-15 メイン確認値の記録／2026-12-18 実経路の公式再確認＋試行計画 ローカル環境 作成／2026-12-19 試行実施（下記）",
+  "measured": "deepseek v4.1 flash 1017＋無検閲版（opencode経由） 開発・実装 安価な定型テキスト処理（非アダルト含む）、公開素材ベースの案出し、無検閲モデルの文章品質の見極め 2026-12-15 メイン確認値の記録／2026-12-18 実経路の公式再確認＋試行計画 ローカル環境 作成／2026-12-19 試行実施（下記）"
+ },
+ {
+  "id": "LLM-05",
+  "name": "Gemini Helium（高速・低価格の作業員モデル）",
+  "category": "開発・実装",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ✅疎通・生成検証済み（2026-12-19、@studio_yebisu 投稿 2133967794329043295 の精査を機に実走）。",
+  "measured": "gemini helium（高速・低価格の作業員モデル） 開発・実装 司令塔＋作業員構成の作業員側（要約・分類・一次処理・長文の読み込み）、動画理解が本命の検証待ち用途（ティアラボ・tiktok制作の下処理） 要約タスク1件を実走し品質・速度を確認（2026-12-19）。同日、動画理解も実走検証: 正解付き合成動画（6秒）で形・色・移動方向・出現時刻・背景の4点全て正解（赤い円の左→右＋拡大、青い四角の下→上、5秒頃に左下へ緑の三角形出現、白背景）。7.0秒、2,064トークン。テスト一式は ローカル環境（ヘルパーに video サブコマンド追加済み）"
+ },
+ {
+  "id": "LLM-06",
+  "name": "gemini-api CLI（Google公式、v0.8.0）",
+  "category": "開発・実装",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "models list（ライブAPI）= 75モデル（2026-11-28 のヘルパー経由50件から増加。投稿の「50モデル」主張は当時値で現在は75）。",
+  "measured": "gemini-api cli（google公式、v0.8.0） 開発・実装 gemini 系のマルチモーダル処理をシェルから一発で回す場面（analyze の動画・音声・pdf・youtube url 入力、transcribe、files 管理）。単発のテキスト生成は既存ヘルパー（127 と同経路）でも可 models list（ライブapi）= 75モデル（2026-11-28 のヘルパー経由50件から増加。投稿の「50モデル」主張は当時値で現在は75）。generate は hydrogen 3.9秒／helium 3.1秒で成功。analyze は動画ファイル入力→helium で正解応答 2.8秒（ヘルパーの video 経路より速い）"
+ },
+ {
+  "id": "IMG-01",
+  "name": "いらすとや（資料作成用フリーイラスト素材）",
+  "category": "画像・デザイン",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "✅ 利用可（アカウント不要、公式サイトから取得）。",
+  "measured": "いらすとや（資料作成用フリーイラスト素材） 画像・デザイン プレゼン資料、ブログ記事の挿絵、youtube サムネイル、説明図の補助"
+ },
+ {
+  "id": "IMG-02",
+  "name": "Canva（デザイン作成）",
+  "category": "画像・デザイン",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "✅ 接続済み・利用可（2026-11-25 に運営者が接続リンクから承認し、同日に status = connected を実確認）。",
+  "measured": "canva（デザイン作成） 画像・デザイン"
+ },
+ {
+  "id": "IMG-03",
+  "name": "Figma（デザインファイルの読み取り・編集）",
+  "category": "画像・デザイン",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "figma（デザインファイルの読み取り・編集） 画像・デザイン scenescope の画面設計確認、webアプリのui叩き台 なし（接続のみ）"
+ },
+ {
+  "id": "IMG-04",
+  "name": "Krea（画像・動画生成）",
+  "category": "動画・映像",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "krea（画像・動画生成） 動画・映像 youtubeサムネイル、ブログ・note・sns の挿絵、動画素材 なし（接続のみ）"
+ },
+ {
+  "id": "IMG-05",
+  "name": "UI/UX Pro Max（デザインインテリジェンススキル）",
+  "category": "画像・デザイン",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "スタイル検索／design-system 生成の実走成功（2026-12-03）。image-library v1.4 の再設計（2026-12-06）等で使用",
+  "measured": "ui/ux pro max（デザインインテリジェンススキル） 画像・デザイン サイト／spaces／管理画面系 ui の設計・実装の質上げ。scenescope やブログ刷新、判断待ちデッキのようなカード ui スタイル検索／design-system 生成の実走成功（2026-12-03）。image-library v1.4 の再設計（2026-12-06）等で使用"
+ },
+ {
+  "id": "IMG-06",
+  "name": "Clothsy AI try-on API（仮想試着 API — 人物写真＋衣服画像→着用画像）",
+  "category": "画像・デザイン",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "FitMirror（https://github.com/starwingmaxx/fitmirror）を構築し本番デプロイ済み（https://fitmirror.pages.dev、Pages secret CLOTHSY_API_KEY 設定済み）。単体テスト 8/8。",
+  "measured": "clothsy ai try-on api（仮想試着 api — 人物写真＋衣服画像→着用画像） 画像・デザイン hackthefashion global'26（fitmirror）。ファッション ec の試着・スタイリング機能全般 fitmirror（https://github.com/starwingmaxx/fitmirror）を構築し本番デプロイ済み（https://fitmirror.pages.dev、APIキー設定済み（値は非公開））。単体テスト 8/8。2026-12-07 に直接 api で実 try-on 成功（ai 生成成人モデル＋デニムジャケット、結果を目視確認、verification/tryon-01-result.jpg）。本番 /health 200、/api/credits 200 {credits:99}。アプリ経由 try-on は当初 worker が idempotency-key 未送信＋入れ子ボディのため作成段で 400（missing_idempotency_key）だったが、同日 worker.js を修正（フラット形＋idempotency-key: crypto.randomuuid()）し本番デプロイ（545db3a6）→ post /api/tryon が 202→success を確認、残高 98。デモ撮影の ui try-on でもう1件消費し残高 97。同一入力では結果画像がバイト一致で返る（決定的/キャッシュ）。詳細は ローカル環境 と credits.md"
+ },
+ {
+  "id": "IMG-07",
+  "name": "Liquid Glass UI（Apple 風ガラス質感の React コンポーネント集、WebGL2 実装）",
+  "category": "画像・デザイン",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "精査のみ（2026-12-10、運営者が共有した X ポスト経由）",
+  "measured": "liquid glass ui（apple 風ガラス質感の react コンポーネント集、webgl2 実装） 画像・デザイン 「apple 風ガラス質感が欲しい lp」など質感が主役のピンポイント案件の参照先。常用のデザインシステムではない（標準は img-05 ui/ux pro max のまま） 精査のみ（2026-12-10、運営者が共有した x ポスト経由）"
+ },
+ {
+  "id": "IMG-08",
+  "name": "Pomelli（Google LabsのAI広告素材生成、写真＋一文で宣伝素材）",
+  "category": "画像・デザイン",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "2026-12-13 架空焼き菓子ブランド「ほしぞらベイク」＋生成写真3枚→約2分で1080×1920広告素材4枚、課金・クレジット表示なし。動画在庫: ローカル環境",
+  "measured": "pomelli（google labsのai広告素材生成、写真＋一文で宣伝素材） 画像・デザイン tiktok ai実演ネタ、店舗・商品の宣伝素材のたたき台（公開前に商品再現を必ず目視確認） 2026-12-13 架空焼き菓子ブランド「ほしぞらベイク」＋生成写真3枚→約2分で1080×1920広告素材4枚、課金・クレジット表示なし。動画在庫: ローカル環境"
+ },
+ {
+  "id": "IMG-09",
+  "name": "No Slop UI（AI 生成 UI のレビュー用スキル）",
+  "category": "画像・デザイン",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "レビュー実走（2026-12-15、review-demo-2026-12-15.md）。IMG-05で設計→IMG-09で最終レビューの併用が妥当",
+  "measured": "no slop ui（ai 生成 ui のレビュー用スキル） 画像・デザイン バウンティ応募アプリ・管理画面系 ui の最終レビュー、codex 指示書への添付 レビュー実走（2026-12-15、review-demo-2026-12-15.md）。img-05で設計→img-09で最終レビューの併用が妥当"
+ },
+ {
+  "id": "IMG-10",
+  "name": "Inspicado（成功アプリの画面・フロー参照ライブラリ＋MCP）",
+  "category": "画像・デザイン",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "検索確認のみ（2026-12-15）",
+  "measured": "inspicado（成功アプリの画面・フロー参照ライブラリ＋mcp） 画像・デザイン アプリ/ui制作時の実例参照、オンボーディング・ペイウォール設計、バウンティ応募アプリの品質上げ 検索確認のみ（2026-12-15）"
+ },
+ {
+  "id": "IMG-11",
+  "name": "Google DESIGN.md（デザインシステムをエージェントに渡す標準形式＋CLI）",
+  "category": "画像・デザイン",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "ノア常駐スペース白×青パレット（白70/青25/紫5、名前プレート・常駐枠・順位カード等9部品）をトークン化しlint通過（2026-12-15）。",
+  "measured": "google design.md（デザインシステムをエージェントに渡す標準形式＋cli） 画像・デザイン キャラ／ブランドのデザインシステム永続化、複数チャット・codex併用時の色と原則の共有、トークン配布（style dictionary直列） ノア常駐スペース白×青パレット（白70/青25/紫5、名前プレート・常駐枠・順位カード等9部品）をトークン化しlint通過（2026-12-15）。同日夜、color-system提案3点（border・状態色・暗地マッピング）とemilモーション改訂（呼吸4200ms・まばたき・視線120ms・首かしげイベント・ui曲線）をdesign.mdへ適用し色26・モーション7・部品15でlintエラー0（警告4件は装飾/枠線色の部品未参照で意図的）、dtcg再書き出し済み"
+ },
+ {
+  "id": "IMG-12",
+  "name": "Adobe Leonardo（目標コントラスト比から色生成・検証）",
+  "category": "開発・実装",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ✅検証済み（2026-12-15、ノア白×青パレット全40ペア実測）",
+  "measured": "adobe leonardo（目標コントラスト比から色生成・検証） 開発・実装 パレット確定時のコントラスト検証、4.5:1未満ペアの代替色生成、design.mdトークンの数値裏付け ノア白×青パレット40ペア検証・代替値生成（2026-12-15）"
+ },
+ {
+  "id": "IMG-13",
+  "name": "Owl-Listener color-system（カラーシステム構築手順スキル）",
+  "category": "画像・デザイン",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "ノアパレットへの当てはめ試用（2026-12-15、自前計算）",
+  "measured": "owl-listener color-system（カラーシステム構築手順スキル） 画像・デザイン 決めた色を役割付きシステムに組み立てる工程、スケール不足の点検 ノアパレットへの当てはめ試用（2026-12-15、自前計算）"
+ },
+ {
+  "id": "IMG-14",
+  "name": "Emil Kowalski Skills＋GSAP AI Skills（モーション判断基準＋実装スキル）",
+  "category": "画像・デザイン",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ✅導入済み（2026-12-15、監査後に手動コピー、上流インストーラ未使用）",
+  "measured": "emil kowalski skills＋gsap ai skills（モーション判断基準＋実装スキル） 画像・デザイン アイドルモーション・uiマイクロインタラクションの判断と実装、判定演出の段取り（gsap timeline）、モーションレビュー 導入＋ノア適用メモ作成（2026-12-15）"
+ },
+ {
+  "id": "VID-01",
+  "name": "Runway（動画・画像・音声生成）",
+  "category": "動画・映像",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "runway（動画・画像・音声生成） 動画・映像 youtubeランキング動画の素材生成、bgm・ナレーション試作 なし（接続のみ）"
+ },
+ {
+  "id": "VID-02",
+  "name": "OpusClip（SNS動画クリップ作成）",
+  "category": "動画・映像",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "opusclip（sns動画クリップ作成） 動画・映像 youtubeランキングの長尺動画から shorts／tiktok／リールへの切り出し なし（接続のみ）"
+ },
+ {
+  "id": "VID-03",
+  "name": "Descript（音声・動画編集）",
+  "category": "動画・映像",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "descript（音声・動画編集） 動画・映像 ハッカソンのデモ動画編集（文字起こしベースでカット）、音声のクリーンアップ、字幕用テキストの書き出し なし（接続のみ）"
+ },
+ {
+  "id": "VID-04",
+  "name": "動画制作スタック（Remotion／HyperFrames 中心のコード動画生成）",
+  "category": "動画・映像",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "2026-11-30 に VM で両者を実測（Node 24.22.1／ffmpeg 8.1.2／4vCPU／7.9GB）。Remotion 4.0.547：導入 140 秒、テスト描画（2 秒・720p）40 秒（初回の headless shell 準備込み）、試作 1,110 フレームを 105 秒。",
+  "measured": "動画制作スタック（remotion／hyperframes 中心のコード動画生成） 動画・映像 youtube ランキング動画のテンプレ量産、ハッカソンのデモ動画制作、news-image 系のテンプレ化、サイト／ゲーム系バウンティの画面密度上げ（アニメーション足し） 2026-11-30 に vm で両者を実測（node 24.22.1／ffmpeg 8.1.2／4vcpu／7.9gb）。remotion 4.0.547：導入 140 秒、テスト描画（2 秒・720p）40 秒（初回の headless shell 準備込み）、試作 1,110 フレームを 105 秒。hyperframes 0.10.2：導入 33 秒、テスト描画（10 秒・1080p）57.3 秒（回避策適用後）。出典：@okapi_fukugyo のポスト 2126472932188975381（2026-11-28、運営者が 2026-11-30 に共有して導入決定）"
+ },
+ {
+  "id": "VID-05",
+  "name": "Google Flow（動画生成、Google AI Pro 枠）",
+  "category": "動画・映像",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "テスト生成成功（2026-12-04）。登録バッチの Flow 項目は完了",
+  "measured": "google flow（動画生成、google ai pro 枠） 動画・映像 youtubeランキング／sns集客用の短い動画素材（オープニング・bgm映像・shorts用クリップ）。luma（無料枠廃止）の代替ルート テスト生成成功（2026-12-04）。登録バッチの flow 項目は完了"
+ },
+ {
+  "id": "VID-06",
+  "name": "Google Vids 無料 AI 動画生成（Gemini Omni 1.1 Flash、2026-09-23 公開）",
+  "category": "動画・映像",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ⚠️候補（公式情報で確認済み、未検証）— Google 公式ブログ（blog.google、2026-09-23）で確認：Google アカウント／Workspace アカウントなら誰でも vids.new で無料生成可。",
+  "measured": "google vids 無料 ai 動画生成（gemini omni 1.1 flash、2026-09-23 公開） 動画・映像 youtube ランキング／sns 用の 1080p 短尺素材（オープニング・場面転換クリップ）。google flow（054、日次50クレジット・720p）と併用できる別枠 なし（公式ブログ＋複数解説で確認のみ。運営者の判断待ち）"
+ },
+ {
+  "id": "VID-07",
+  "name": "explainroo（エージェント向けナレーション付き解説動画キット）",
+  "category": "動画・映像",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "2026-12-20 試行1本完走（weapons-ledger.mp4、32.23秒、焼き込み字幕＋SRT/VTT/カバー同時生成、check no problems）。初回セットアップDL約9分込みで着手〜検証約23分",
+  "measured": "explainroo（エージェント向けナレーション付き解説動画キット） 動画・映像 youtube ランキングの解説パート、scenescope やブログ記事の解説動画化、ハッカソンのデモ動画。codex に「explainroo で作って」と投げる形 2026-12-20 試行1本完走（weapons-ledger.mp4、32.23秒、焼き込み字幕＋srt/vtt/カバー同時生成、check no problems）。初回セットアップdl約9分込みで着手〜検証約23分"
+ },
+ {
+  "id": "VID-08",
+  "name": "universal-video-skills（ベンダー中立の動画制作スキル集）",
+  "category": "動画・映像",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "2026-12-07 に9スキル全てを導入・配置確認済み（制作実走はこれから）",
+  "measured": "universal-video-skills（ベンダー中立の動画制作スキル集） 動画・映像 tierlab の youtube ランキング動画＋shorts 制作の「型」として。既存の thumbnail-design（skl-01）や explainroo（vid-07）と重ならず、制作クラフトを補完する 2026-12-07 に9スキル全てを導入・配置確認済み（制作実走はこれから）"
+ },
+ {
+  "id": "VID-09",
+  "name": "video-marketer（YouTube 戦略スキル）",
+  "category": "開発・実装",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "2026-12-07 に導入・配置確認済み（記事での実走はこれから）",
+  "measured": "video-marketer（youtube 戦略スキル） 開発・実装 tierlab の「shorts-first」方針に直結する戦略レイヤー。長尺→shorts の再利用カスケード設計 2026-12-07 に導入・配置確認済み（記事での実走はこれから）"
+ },
+ {
+  "id": "VID-10",
+  "name": "2short.ai（長尺→Shorts 自動切り出し、無料枠は透かしなし1080p）",
+  "category": "動画・映像",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "2026-12-08 に公式サイトで機能・対応言語を確認。料金は appscribed／generatecontent／aipresso／appterly／shortstack の5ソースが一致（2026-11-10〜12-01 に料金ページを確認）。",
+  "measured": "2short.ai（長尺→shorts 自動切り出し、無料枠は透かしなし1080p） 動画・映像 tierlab の長尺→shorts 再利用カスケード（vid-09 video-marketer の戦略）の切り出し工程。opusclip（接続済み）は無料枠が透かしありのため、透かしなし無料枠として対抗軸。ただし無料エクスポートのキュー問題が解決しない限り、実用は lite 以上か要実測 2026-12-08 に公式サイトで機能・対応言語を確認。料金は appscribed／generatecontent／aipresso／appterly／shortstack の5ソースが一致（2026-11-10〜12-01 に料金ページを確認）。無料エクスポートの実走は未実施"
+ },
+ {
+  "id": "VID-11",
+  "name": "LoreMotion（無料AI動画生成：720p・音声つき・透かしなし・商用可を公式明記）",
+  "category": "動画・映像",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "2026-12-09 に公式サイト（機能・料金・FAQ・商用条件）を確認。クラウドブラウザでの生成テストは Turnstile で失敗（生成未送信、アカウント作成・支払いなし）",
+  "measured": "loremotion（無料ai動画生成：720p・音声つき・透かしなし・商用可を公式明記） 動画・映像 shorts／sns用 720p・音声つきクリップ。既存の無料枠と比べ、720p＋同期音声＋無制限＋商用可の公式明記が揃う最強の紙面スペック（upsampler（旧090・2026-12-20台帳整地で削除済み）は 480p・1日約3本、flaq（旧073・同削除済み）／flyne は 480p・5秒）。ただし実用性は turnstile の壁次第で、運営者の chrome 経由の実走が次の確認点 2026-12-09 に公式サイト（機能・料金・faq・商用条件）を確認。クラウドブラウザでの生成テストは turnstile で失敗（生成未送信、アカウント作成・支払いなし）"
+ },
+ {
+  "id": "VID-12",
+  "name": "Agnes Video Generator（無料AI動画生成：720P・4〜12秒・TTSナレーション＋字幕付き、OSS）",
+  "category": "動画・映像",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "2026-12-09 に README 全文（v8.2.1・機能・FAQ・商用注意・9:16 欠陥）を確認。運営者の判断待ち",
+  "measured": "agnes video generator（無料ai動画生成：720p・4〜12秒・ttsナレーション＋字幕付き、oss） 動画・映像 shorts／sns用 720p クリップ（既存の無料枠は 480p・2〜5秒中心で、こちらは 4〜12秒・720p と長い）。ナレーション＋字幕付きのマルチショット物語動画は explainroo（vid-07）の代替・補完にもなる。remotion（vid-04）パイプラインへの素材供給 2026-12-09 に readme 全文（v8.2.1・機能・faq・商用注意・9:16 欠陥）を確認。運営者の判断待ち"
+ },
+ {
+  "id": "VID-13",
+  "name": "AIVideoWatch AI Video Pricing MCP（動画モデルのライブ料金照会、無料・認証なし）",
+  "category": "動画・映像",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "2026-12-09 に VM から initialize＋tools/list を実測（200、4ツール）。",
+  "measured": "aivideowatch ai video pricing mcp（動画モデルのライブ料金照会、無料・認証なし） 動画・映像 有料動画モデル（veo／kling／seedance 等）を使う場面での料金比較・予算見積もり。flow（vid-05）のクレジット残量と有料モデルの $/秒比較。バウンティのデモ動画で有料モデルを検討する際の一次確認 2026-12-09 に vm から initialize＋tools/list を実測（200、4ツール）。2026-12-20 に rest 実取得成功（pricing.json 200・420,812b・2.47秒、models.json 200・1.6mb、データ鮮度表示 x-data-last-verified: 2026-12-20、102ツール・38モデル・4,226料金。最安は gemini omni 1.2 $0.008/秒（google flow・音声あり）、1080p中央値 $0.17125/秒）。mcp tools/call 実呼び出しは環境ポリシー遮断で未了（サービス側失敗ではない、再実行スクリプトは ローカル環境）。codex への登録は未実施"
+ },
+ {
+  "id": "VID-14",
+  "name": "Adobe Firefly 無料プラン（画像→動画生成、透かしなし・商用可）",
+  "category": "動画・映像",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "なし（候補として報告のみ。運営者の判断待ち）",
+  "measured": "adobe firefly 無料プラン（画像→動画生成、透かしなし・商用可） 動画・映像 tierlab ランキング動画のオープニング・キーアートの動き付け、shorts／tiktok 用の短い動画素材。flow（vid-05）の veo 枠・loremotion（vid-11）と並ぶ「透かしなし・商用可」の無料枠で、画像→動画に特化している点が差別化 なし（候補として報告のみ。運営者の判断待ち）"
+ },
+ {
+  "id": "VID-15",
+  "name": "Clips Kitty（長尺→Shorts 自動切り出し、無料・OSS・ローカル実行）",
+  "category": "動画・映像",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "なし（候補として報告のみ。運営者の判断待ち）",
+  "measured": "clips kitty（長尺→shorts 自動切り出し、無料・oss・ローカル実行） 動画・映像 tierlab の長尺ランキング動画→shorts カスケード（vid-09 video-marketer の戦略レイヤー）の切り出し工程。2short.ai（080、クラウド・無料エクスポートのキュー問題あり）のローカル／無料の対抗軸。opus clip（039、無料枠は透かしあり・月60分）の代替 なし（候補として報告のみ。運営者の判断待ち）"
+ },
+ {
+  "id": "VID-16",
+  "name": "Remotion 公式スキル（remotion-dev/skills）",
+  "category": "開発・実装",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ⚠️候補（2026-12-10、X @SkyzeeReal のスキル12選ポストの精査で再確認。",
+  "measured": "remotion 公式スキル（remotion-dev/skills） 開発・実装 tierlab の本編・shorts 制作、tiktok 実演動画の remotion 化、デモ動画制作全般 なし（実在確認まで。運営者の判断待ち）"
+ },
+ {
+  "id": "VID-17",
+  "name": "Live2D風スチル制作パイプライン（画像生成→パーツ分解→レイヤーアニメーション）",
+  "category": "画像・デザイン",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ✅Phase 0 検証済み（2026-12-10）。",
+  "measured": "live2d風スチル制作パイプライン（画像生成→パーツ分解→レイヤーアニメーション） 画像・デザイン tiktok/youtube の動く素材、line アニメーションスタンプ、fanza同人の動く表紙・販促、ゲーム販促・サムネイル、framer テンプレのヒーロー素材 phase 0〜5 構築済み（2026-12-10〜11）。phase 4 立ち絵41レイヤー、phase 5 パラメータ駆動リグ再構築＋ティアラボ紹介キャラ「ノア」37レイヤー（再合成差4.11、ランキング紹介デモ・透過webm書き出し済み、live2d-studio-v3.zip）。分解は nano-banana-3 必須、量産目安約¥680〜900/キャラ。livliv player（apache-2.0）実走比較は、運営者承認（2026-12-12）後もシステム実行リスク検査で再度ブロックされ未実測。静的確認では noa.livliv（version 4、36レイヤー）は形式骨格に一致。採用判断は保留、自前 studio5 継続。詳細は ローカル環境"
+ },
+ {
+  "id": "VID-18",
+  "name": "shot-scraper video（YAML ストーリーボードでブラウザ操作を動画録画）",
+  "category": "動画・映像",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ✅検証済み（2026-12-15、VM の /tmp venv に pip install し、ローカルページのクリック操作を YAML で録画：demo.webm 16KB＋demo.mp4 6KB・2.08秒を生成、exit 0）",
+  "measured": "shot-scraper video（yaml ストーリーボードでブラウザ操作を動画録画） 動画・映像 バウンティ応募デモ動画の自動生成、tiktok「ツール実演」の画面録画素材、codex 実装の動作証明を運営者へ渡す形 ローカルデモ録画の実走（2026-12-15）。同日、dockholdアプリ実演録画を試行したが外部urlはvm出口プロキシでerr_tunnel_connection_failedとなり、ローカル再現デモで代替録画（ローカル環境、クリック3回＋wait_forアサーション成功）。外部サイト録画はvmからは不可が確定"
+ },
+ {
+  "id": "VID-19",
+  "name": "YMM4 ymmp直接編集（AIにプロジェクトファイルを編集させて納品）",
+  "category": "開発・実装",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "投稿精査のみ（2026-12-15）",
+  "measured": "ymm4 ymmp直接編集（aiにプロジェクトファイルを編集させて納品） 開発・実装 ゆっくり解説系チャンネルを立てる場合の量産基盤、編集画面を見せる実演動画 投稿精査のみ（2026-12-15）"
+ },
+ {
+  "id": "VID-20",
+  "name": "動画量産パイプライン（台本JSON→動画、TikTok/TierLab共通）",
+  "category": "動画・映像",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ✅検証済み（2026-12-15、運営者承認「全てやってみたい」で構築。",
+  "measured": "動画量産パイプライン（台本json→動画、tiktok/tierlab共通） 動画・映像 tiktok実演・tierlabランキング/shortsの量産、バウンティデモ動画 初回226.7秒（合成91.6／レンダリング76.3／結合56.2→ストリームコピー化で0.8秒）、キャッシュ命中時95.8秒。旧方式（動画ごとにbuild.py手書き115行）の執筆工程が消えるのが主な短縮"
+ },
+ {
+  "id": "VID-21",
+  "name": "ZSky AI（無料動画・画像生成ホスト型MCP）",
+  "category": "動画・映像",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "なし（公式確認＋401実測のみ）",
+  "measured": "zsky ai（無料動画・画像生成ホスト型mcp） 動画・映像 tierlab／tiktok のbロール・場面転換の5秒クリップ量産、サムネイル用画像生成の補助枠 なし（公式確認＋401実測のみ）"
+ },
+ {
+  "id": "VID-22",
+  "name": "tela（MiniMax H3 ローカル動画生成エンジン）",
+  "category": "動画・映像",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ⚠️試行中（2026-12-20、@circlekinakoboo 投稿 2134138906446573877 が発端、運営者承認で試行）。",
+  "measured": "tela（minimax h3 ローカル動画生成エンジン） 動画・映像"
+ },
+ {
+  "id": "AUD-01",
+  "name": "AmiVoice API（音声認識、カスタムコネクタ custom.amivoice）",
+  "category": "音声・音楽",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "Zennfes AmiVoice デモ（TTS音声49.4秒 → 約8秒で文字起こし、原稿との突き合わせまで完了）",
+  "measured": "amivoice api（音声認識、カスタムコネクタ custom.amivoice） 音声・音楽 音声メモ・会議の文字起こし、zennfes amivoice テーマ記事の実証 zennfes amivoice デモ（tts音声49.4秒 → 約8秒で文字起こし、原稿との突き合わせまで完了）"
+ },
+ {
+  "id": "AUD-02",
+  "name": "Otter（会議の文字起こし検索）",
+  "category": "音声・音楽",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "otter（会議の文字起こし検索） 音声・音楽 過去の会議で決まったこと・言及された内容の検索と振り返り なし（接続のみ）"
+ },
+ {
+  "id": "AUD-03",
+  "name": "VOICEVOX ENGINE（無料・ローカル日本語TTS、ナレーション用）",
+  "category": "動画・映像",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "2026-12-02にVMで検証 — /version が 0.26.2 を返し、/speakers で44話者を確認、ランキング風の一文「第5位は、デスク周りをすっきりさせるモニターアームです。」を雨晴はうで合成し4.1秒・24kHz・モノラルのWAVを取得（test-narration.wav）。",
+  "measured": "voicevox engine（無料・ローカル日本語tts、ナレーション用） 動画・映像 youtubeランキング動画・shorts・tiktokのナレーション（武器vid-04の「ローカルtts未導入」の穴を埋める）。remotionの動画生成パイプラインに音声を供給 2026-12-02にvmで検証 — /version が 0.26.2 を返し、/speakers で44話者を確認、ランキング風の一文「第5位は、デスク周りをすっきりさせるモニターアームです。」を雨晴はうで合成し4.1秒・24khz・モノラルのwavを取得（test-narration.wav）。展開は py7zr（.venv内）を使用（7z未導入、aptにp7zip-fullなし）"
+ },
+ {
+  "id": "AUD-04",
+  "name": "faster-whisper（ローカル音声認識、Whisper の高速実装）",
+  "category": "音声・音楽",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "VOICEVOX テスト音声（武器AUD-03の test-narration.wav）の文字起こし成功（2026-12-03）",
+  "measured": "faster-whisper（ローカル音声認識、whisper の高速実装） 音声・音楽 youtube 動画の学習用文字起こし、会議・動画の字幕起こし、音声メモのテキスト化（chrome 不要・外部送信なし） voicevox テスト音声（武器aud-03の test-narration.wav）の文字起こし成功（2026-12-03）"
+ },
+ {
+  "id": "AUD-05",
+  "name": "ACE Music V1 Flash（ローカル音楽生成、オープンウェイト）",
+  "category": "音声・音楽",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "なし",
+  "measured": "ace music v1 flash（ローカル音楽生成、オープンウェイト） 音声・音楽 tierlab／tiktok の bgm・テーマ曲のローカル生成（外部クレジット消費なし） なし"
+ },
+ {
+  "id": "AUD-06",
+  "name": "chibi-tts（ブラウザ完結の超軽量日本語TTS）",
+  "category": "音声・音楽",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ✅検証済み（2026-12-20、@gyakuse 公開・@shino_ojisan 引用投稿 2134272592328769890 が発端）。",
+  "measured": "chibi-tts（ブラウザ完結の超軽量日本語tts） 音声・音楽 サーバーなしで喋らせたい常駐マスコット・web ページ内ナレーション等の軽量音声。動画本編のナレーションは aud-03 voicevox が本命のまま 初回ロード 2,457ms、合成は1文 285〜312ms（音声長の約6〜10倍速、vm ヘッドレス chromium＋ローカルミラー）。声は付属の mio／yamato の2種、感情表現は不可（公式の制限）。教師は irodori-tts 系（echan の音声系譜と同じ作者）"
+ },
+ {
+  "id": "LOC-01",
+  "name": "uv / Python 3.13（make.fun grade-local 用ランタイム）",
+  "category": "開発・実装",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "btc-race-4h-20261129-1500 で grade-local（process driver）が完走し本番と同値の dev スコアを確認",
+  "measured": "uv / python 3.13（make.fun grade-local 用ランタイム） 開発・実装 python 製バウンティ entry の公式ローカルグレード btc-race-4h-20261129-1500 で grade-local（process driver）が完走し本番と同値の dev スコアを確認"
+ },
+ {
+  "id": "LOC-02",
+  "name": "LookAtMyQuant（量子化コンパイラ＋ローカル推論ランタイム）",
+  "category": "開発・実装",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "一次確認のみ（2026-12-18）。公式 README の CUDA 手順・HF ファイル実容量・pyproject の依存ピンを確認。",
+  "measured": "lookatmyquant（量子化コンパイラ＋ローカル推論ランタイム） 開発・実装 qwen4-35b-a3b（旧108・2026-12-20台帳整地で本項目へ統合済み）を 運営者pc の ram 32gb に収める現実解の検証。入れば「クラウドが拒否する領域の生成」「未公開原稿を外部に出さない処理」のローカル実行基盤になる 一次確認のみ（2026-12-18）。公式 readme の cuda 手順・hf ファイル実容量・pyproject の依存ピンを確認。実走結果はダブルクリック後に追記する"
+ },
+ {
+  "id": "3D-01",
+  "name": "The Sandbox Studio（AI支援マルチプレイゲーム制作＋収益化プラットフォーム）",
+  "category": "ゲーム制作",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ✅検証済み（2026-12-05、環境構築＋初版生成まで実証完了）— 公式ドキュメント＋運営者のChromeでの実地確認済み：アカウント starwingmaxx（登録メールアドレス）で Creator Hub にログイン済み、My Projects は空。",
+  "measured": "the sandbox studio（ai支援マルチプレイゲーム制作＋収益化プラットフォーム） ゲーム制作 ゲームジャム「steal a…」（$20,000、締切 2027-01-04 15:00 uk＝01-05 00:00 jst）への応募、ゲーム内課金/コスメ/creator marketplace での収益化実験。運営者のゲーム制作情報の蓄積・イラスト技能と接続可能 2026-12-05 適合度検証（公式確認＋hub実地確認）＋環境構築セッション成功：ドットメンが 運営者pc で studio 20.2.1（導入済み）＋node 24/pnpm 11 追加＋mcp 17350＋codex oauth 接続を通し、gem heist mini 初版を約16分で生成、play でループ一周（宝石→警報→脱出935点→強化→第2ラウンド、ポーズ・retry）を確認。残課題は1ラウンド約22秒と短いこと、効果音の実聴・マウス視点の未確認。詳細: ローカル環境"
+ },
+ {
+  "id": "3D-02",
+  "name": "awesome-gamedev-agent-skills（ゲーム開発スキル82件）",
+  "category": "ゲーム制作",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "実在確認＋8件導入（2026-12-15）",
+  "measured": "awesome-gamedev-agent-skills（ゲーム開発スキル82件） ゲーム制作 html5ゲーム新規制作、itch.io jam、ゲーム制作鉱脈の試作 実在確認＋8件導入（2026-12-15）"
+ },
+ {
+  "id": "3D-03",
+  "name": "Codex Astra＋C++ 手続き的3Dアバター生成（Blenderなし）",
+  "category": "画像・デザイン",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "ノア3D試作1件（2026-12-15、v2提示→運営者指摘を受けv3反復5回・約5分で改善版提示）",
+  "measured": "codex astra＋c++ 手続き的3dアバター生成（blenderなし） 画像・デザイン キャラ3d試作、tiktok実演ネタ（「チャットから数分で3dアバター」型） ノア3d試作1件（2026-12-15、v2提示→運営者指摘を受けv3反復5回・約5分で改善版提示）"
+ },
+ {
+  "id": "3D-04",
+  "name": "Comfy Tatami（1枚テクスチャ→PBRマップ5種、オープンウェイト）",
+  "category": "画像・デザイン",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "なし（公式確認のみ）",
+  "measured": "comfy tatami（1枚テクスチャ→pbrマップ5種、オープンウェイト） 画像・デザイン playgama／playables向け放置ゲームや3d試作のテクスチャ素材量産、ノア3d試作（3d-03）の質感付け、ゲーム素材の販売素材化（商用可ライセンスが効く） なし（公式確認のみ）"
+ },
+ {
+  "id": "3D-05",
+  "name": "Aseprite MCP（diivi、ピクセルアート制作MCP）",
+  "category": "開発・実装",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ⚠️候補（2026-12-18、公式README確認のみ。",
+  "measured": "aseprite mcp（diivi、ピクセルアート制作mcp） 開発・実装 playgama向け放置ゲーム（2026-12-23判定スプリント）のドット絵スプライト・アニメーション量産、ゲーム素材の販売素材化、lineスタンプ等のドット絵系素材 なし（公式確認のみ）"
+ },
+ {
+  "id": "3D-06",
+  "name": "SolidCraft（AIエージェントが駆動できるパラメトリックCAD＋MCP）",
+  "category": "画像・デザイン",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "2026-12-18 VM小試行成功。GitHubリリース v0.67.1 の solidcraft-cli Linux x86_64バイナリ（約159MB）を ローカル環境 へ導入。",
+  "measured": "solidcraft（aiエージェントが駆動できるパラメトリックcad＋mcp） 画像・デザイン 3dプリント用小物（ケーブルコーム、モニター台スペーサー、ケース、ブラケット等）のエージェント設計、ノア3d試作（3d-03）の部品・質感付けの前段、desk life labのデスク小物の自作設計ネタ 2026-12-18 vm小試行成功。githubリリース v0.67.1 の solidcraft-cli linux x86_64バイナリ（約159mb）を ローカル環境 へ導入。ヘッドレスmcp（solidcraft-cli mcp --headless --allow-path <work>）の initialize＋tools/list をvmから実測（ツール10個: find_commands／call_command／batch／run_script／inspect_design／measure／body_topology／screenshot／pending／skill_reference）。codexへ codex mcp add solidcraft で登録し、各ツールに approval_mode = \"approve\" を設定して codex exec（gpt-6.3-astra、約1分・12,006トークン）からケーブルコーム（120×30×5mm、スロット5本・歯6本・歯先フィレット1mm）を設計。出力: ローカル環境（301,484b）／cable_comb.step（79,009b、ap242）／cable_comb.sc（73,439b）。独立検証済み: cli eval cable_comb.sc で再計測し、1ボディ・closed・bbox 120×30×5mm・体積14,987.12mm³がcodex報告と完全一致、タイムラインにエラーなし。失敗は初回の codex exec が信頼ディレクトリ外で停止した1件のみ（--skip-git-repo-check で解消）"
+ },
+ {
+  "id": "3D-07",
+  "name": "Bob（Bndrwe、AIエージェント向け3Dモデリング／パストレーシングエンジン）",
+  "category": "画像・デザイン",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "eval＋GLB/STL書き出し＋プレビューレンダ（400x300、8spp）まで1.8秒、全4パーツ watertight=true。GLB 115,832 bytes／STL 66,684 bytes／PNG 42,771 bytes。",
+  "measured": "bob（bndrwe、aiエージェント向け3dモデリング／パストレーシングエンジン） 画像・デザイン ゲーム用小物・プロップの量産、stl立体物、モックアップの速い試作、tiktok実演素材 eval＋glb/stl書き出し＋プレビューレンダ（400x300、8spp）まで1.8秒、全4パーツ watertight=true。glb 115,832 bytes／stl 66,684 bytes／png 42,771 bytes。成果物とスクリプトは ローカル環境"
+ },
+ {
+  "id": "SRC-01",
+  "name": "Parallel MCP（キー不要のWeb検索・取得・真偽判定）",
+  "category": "データ・リサーチ",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "「Kaggle無料GPU枠」の検証で公式ドキュメントから週30時間・T4 x2仕様を確認",
+  "measured": "parallel mcp（キー不要のweb検索・取得・真偽判定） データ・リサーチ 公式一次情報を出典つきで素早く引く第二の検索エンジン。通常の browser.search との併用・相互検証 「kaggle無料gpu枠」の検証で公式ドキュメントから週30時間・t4 x2仕様を確認"
+ },
+ {
+  "id": "SRC-02",
+  "name": "DeepWiki MCP（GitHubリポジトリの解説）",
+  "category": "開発・実装",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "D4Vinci/Scrapling のフェッチャ構成を約12秒で正確に回答",
+  "measured": "deepwiki mcp（githubリポジトリの解説） 開発・実装 初見のossの構造・使い方の把握、導入前の当たり付け d4vinci/scrapling のフェッチャ構成を約12秒で正確に回答"
+ },
+ {
+  "id": "SRC-03",
+  "name": "Scrapling（ローカルWebスクレイピング）",
+  "category": "Web・公開基盤",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "x.com の記事ポストを Fetcher で 200・全文取得（クラウドブラウザが403全滅した相手。武器SNS-01 syndication と並ぶX読みの別ルート）。",
+  "measured": "scrapling（ローカルwebスクレイピング） web・公開基盤 通常の取得が403で弾かれる公開ページの読み取り、cssセレクタでの要素抽出、並列クロール x.com の記事ポストを fetcher で 200・全文取得（クラウドブラウザが403全滅した相手。武器sns-01 syndication と並ぶx読みの別ルート）。quotes.toscrape.com で抽出10件正確・1.7秒"
+ },
+ {
+  "id": "SRC-04",
+  "name": "TinyFish（WebエージェントAPI：STEALTHブラウザ＋国別プロキシ）",
+  "category": "Web・公開基盤",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "疎通確認まで（2026-12-03）。ASIN 4件テストは実施中",
+  "measured": "tinyfish（webエージェントapi：stealthブラウザ＋国別プロキシ） web・公開基盤 通常ブラウザで弾かれるサイトの読み取り（amazon.co.jp 商品ページの asin 確認が最初の試験対象） 疎通確認まで（2026-12-03）。asin 4件テストは実施中"
+ },
+ {
+  "id": "SRC-05",
+  "name": "Docling（AI文書解析：PDF/Office → Markdown/JSON）",
+  "category": "開発・実装",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "テスト PDF 変換成功（2026-12-03）。TikTok 9本目実演で実表を検証（2026-12-15、自作3ページPDF・表3つ・見出し8つ）：変換67.5秒（起動込み約90秒）、見出し8/8が##化、表は1つ完璧・1つ見出し行が見出し化・1つ大きく崩れて1行欠落（formula-not-decoded）、日本語途中の空白挿入あり。",
+  "measured": "docling（ai文書解析：pdf/office → markdown/json） 開発・実装 論文・レポート・ppt/word 資料の markdown 化して ai に読ませる前処理。研究室資料や競合レポートの取り込み テスト pdf 変換成功（2026-12-03）。tiktok 9本目実演で実表を検証（2026-12-15、自作3ページpdf・表3つ・見出し8つ）：変換67.5秒（起動込み約90秒）、見出し8/8が##化、表は1つ完璧・1つ見出し行が見出し化・1つ大きく崩れて1行欠落（formula-not-decoded）、日本語途中の空白挿入あり。表の数字は目視確認必須。素材・結果・動画は ローカル環境（12/17 20:00枠候補、未投稿）"
+ },
+ {
+  "id": "SRC-06",
+  "name": "Hyperresearch（引用付き深掘り調査レポート生成、Codex 対応）",
+  "category": "データ・リサーチ",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "インストール＋CLI 動作確認まで（2026-12-05）。運営者の判断待ち",
+  "measured": "hyperresearch（引用付き深掘り調査レポート生成、codex 対応） データ・リサーチ 競合・市場・技術の深掘り調査（出典付きレポート）、a8 高額案件や新規柱の事前調査、vault への調査知見の蓄積 インストール＋cli 動作確認まで（2026-12-05）。運営者の判断待ち"
+ },
+ {
+  "id": "SRC-07",
+  "name": "Andro.io MCP / API（Google Play アプリカタログ読み取り）",
+  "category": "開発・実装",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ✅検証済み（2026-12-11、VM から匿名で実測：REST GET https://api.andro.io/v1/apps/search?q=pdf+scanner&limit=2 が 200 で実データ返却、MCP https://mcp.andro.io/mcp の initialize 200（serve。",
+  "measured": "andro.io mcp / api（google play アプリカタログ読み取り） 開発・実装 tierlab のゲーム系ランキングの裏取り（steam と並ぶモバイル側の一次データ）、tiktok 実演ネタのアプリ調査、desk life lab のアプリ比較記事の数値確認 匿名 rest＋mcp initialize/tools/list の実測（2026-12-11）"
+ },
+ {
+  "id": "SRC-08",
+  "name": "Streams Charts MCP（ライブ配信統計データの MCP、ベータ）",
+  "category": "ゲーム制作",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "公式発表の確認のみ（2026-12-12）",
+  "measured": "streams charts mcp（ライブ配信統計データの mcp、ベータ） ゲーム制作 tierlab の配信者／vtuber 系ランキングの一次データ源（anime corner／mal と並ぶ配信側）、tiktok 実演ネタの配信トレンド調査 公式発表の確認のみ（2026-12-12）"
+ },
+ {
+  "id": "SRC-09",
+  "name": "NewsCatcher Agent API（イベント検索API＋ホスト型MCP）",
+  "category": "データ・リサーチ",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "なし（公式確認のみ）",
+  "measured": "newscatcher agent api（イベント検索api＋ホスト型mcp） データ・リサーチ 新規鉱脈・バウンティ案件のイベント探索、desk記事ネタのニュース裏付け、tierlab海外動向モニター なし（公式確認のみ）"
+ },
+ {
+  "id": "SRC-10",
+  "name": "参考頭脳 refbrain（OpenAlex／arXiv／CORE 学術コーパス検索）",
+  "category": "データ・リサーチ",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "2026-12-18 小試行2本。(1) \"idle game player retention\" --limit 3 → arXiv 3件・CORE 3件、要旨つきで取得（ただし arXiv 分はゲーム一般寄りで retention 直撃は薄め）。",
+  "measured": "参考頭脳 refbrain（openalex／arxiv／core 学術コーパス検索） データ・リサーチ 企画・記事・制作の判断材料、先行研究の確認（「もう調べられているか」「定説は何か」）、ゲーム設計・学習科学・ランキング等の裏付け取り 2026-12-18 小試行2本。(1) \"idle game player retention\" --limit 3 → arxiv 3件・core 3件、要旨つきで取得（ただし arxiv 分はゲーム一般寄りで retention 直撃は薄め）。(2) \"spaced repetition learning\" --limit 3 → core 3件が直撃（間隔反復の記憶研究、要旨1,000〜2,000字）。openalex は両回とも 429。arxiv は2回目に接続断が1回（再試行で復帰する類の transient）"
+ },
+ {
+  "id": "SRC-11",
+  "name": "Ateve（エージェント向け検索API＋ホスト型MCP）",
+  "category": "データ・リサーチ",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ⚠️候補（2026-12-19、公式料金は複数ソースの公式ページ照合で確認。",
+  "measured": "ateve（エージェント向け検索api＋ホスト型mcp） データ・リサーチ 武器スカウト／desk記事リサーチ／バウンティ調査の検索・ページ取得（firecrawl代替） なし（公式照合のみ）"
+ },
+ {
+  "id": "SRC-12",
+  "name": "TinySearch＋TinyFetch（TinyFish、エージェント向け検索・取得API）",
+  "category": "データ・リサーチ",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ⚠️候補（2026-12-20、公式料金・仕様確認のみ。",
+  "measured": "tinysearch＋tinyfetch（tinyfish、エージェント向け検索・取得api） データ・リサーチ 武器スカウト／desk記事リサーチ／バウンティ調査の検索・ページ取得、google custom search json api（2027-01-01終了）移行先 なし（公式確認のみ）"
+ },
+ {
+  "id": "SNS-01",
+  "name": "X syndication 読み取り（cdn.syndication.twimg.com 経由）",
+  "category": "データ・リサーチ",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "@Akki_AI7 の記事ポスト（2125511159860052117）を取得し、記事タイトルとプレビューを確認",
+  "measured": "x syndication 読み取り（cdn.syndication.twimg.com 経由） データ・リサーチ 懸賞対象ポストや共有されたポストの内容確認を chrome を起こさずに行う @akki_ai7 の記事ポスト（2125511159860052117）を取得し、記事タイトルとプレビューを確認"
+ },
+ {
+  "id": "SNS-02",
+  "name": "vidIQ（YouTube分析）",
+  "category": "データ・リサーチ",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "vidiq（youtube分析） データ・リサーチ youtubeランキング柱のネタ選定と競合分析（柱4に直結） なし（接続のみ）"
+ },
+ {
+  "id": "SNS-03",
+  "name": "Meta Business Manager（Facebook／Instagram広告）",
+  "category": "業務・販売・自動化",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "meta business manager（facebook／instagram広告） 業務・販売・自動化 将来 sns集客で広告を使う段階での費用対効果チェックと下書き作成 なし（接続のみ）"
+ },
+ {
+  "id": "SNS-04",
+  "name": "Monid Free Social API（TikTok/YouTube/Reddit 読み取りの無料枠）",
+  "category": "動画・映像",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ⚠️候補（2026-12-13、公式 dev.monid.ai/tools/tiktok で料金体系を確認：新規 $1 無料クレジット・カード不要、従量は $0.00015/call〜。",
+  "measured": "monid free social api（tiktok/youtube/reddit 読み取りの無料枠） 動画・映像 tiktok 柱のトレンド・教師アカウント観測（chrome なしで検索・文字起こし）、tierlab の youtube コメント／文字起こし調査 公式料金確認のみ（2026-12-13）"
+ },
+ {
+  "id": "SNS-05",
+  "name": "Zernio（旧 Late、SNS統合API＋ホスト型MCP）",
+  "category": "開発・実装",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "なし（公式確認のみ）",
+  "measured": "zernio（旧 late、sns統合api＋ホスト型mcp） 開発・実装 sns集客の予約投稿・分析一本化（youtube tierlab／tiktok @starai788／bluesky側アダルト告知等の非x面） なし（公式確認のみ）"
+ },
+ {
+  "id": "WEB-01",
+  "name": "運営者の Chrome（Muse for Chrome / デバイスブラウザ）",
+  "category": "Web・公開基盤",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "✅ 利用可・実使用で検証済み。",
+  "measured": "運営者の chrome（muse for chrome / デバイスブラウザ） web・公開基盤"
+ },
+ {
+  "id": "WEB-02",
+  "name": "GitHub（gh CLI、starwingmaxx）",
+  "category": "開発・実装",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "公開リポジトリ github.com/starwingmaxx/graveyard-shift を作成・push（.kiro 一式含むことを確認済み）",
+  "measured": "github（gh cli、starwingmaxx） 開発・実装 ハッカソン・バウンティ提出用の公開リポジトリ作成と pages でのアプリ公開（kiroween 型の要件対応） 公開リポジトリ github.com/starwingmaxx/graveyard-shift を作成・push（.kiro 一式含むことを確認済み）"
+ },
+ {
+  "id": "WEB-03",
+  "name": "Cloudflare（Pages / Workers、Web アプリ公開基盤）",
+  "category": "Web・公開基盤",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "ヘルパー ローカル環境 で Pages プロジェクト一覧の取得に成功（scenescope / desk-life-lab / pachinko / portfolio の4件、HTTP 200）。",
+  "measured": "cloudflare（pages / workers、web アプリ公開基盤） web・公開基盤 稼ぐスキーム側の受け皿（ツール系 web アプリ、lp、api）を安く・速く公開する基盤として本命級"
+ },
+ {
+  "id": "WEB-04",
+  "name": "Lovable（Webアプリ生成）",
+  "category": "開発・実装",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "lovable（webアプリ生成） 開発・実装 検証用ページや小ツールの即席構築 なし（接続のみ）"
+ },
+ {
+  "id": "WEB-05",
+  "name": "Replit（クラウド開発環境）",
+  "category": "開発・実装",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "replit（クラウド開発環境） 開発・実装 その場で動くデモや小アプリの公開 なし（接続のみ）"
+ },
+ {
+  "id": "WEB-06",
+  "name": "Vercel（Webデプロイ）",
+  "category": "Web・公開基盤",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "vercel（webデプロイ） web・公開基盤 小さなwebアプリの即時公開、デプロイ状態の確認 なし（接続のみ）"
+ },
+ {
+  "id": "WEB-07",
+  "name": "Wix（Webサイト構築・ストア）",
+  "category": "Web・公開基盤",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "wix（webサイト構築・ストア） web・公開基盤 ポートフォリオや lp の公開、簡易ストアの運用 なし（接続のみ）"
+ },
+ {
+  "id": "WEB-08",
+  "name": "Chrome DevTools MCP（Google公式ブラウザデバッグMCP）",
+  "category": "Web・公開基盤",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "ハンドシェイク＋ツール一覧取得まで（2026-12-03）。実ページのデバッグ適用は次回サイト作業時",
+  "measured": "chrome devtools mcp（google公式ブラウザデバッグmcp） web・公開基盤 サイト構築後の自己デバッグ（コンソールエラー、ネットワーク失敗、表示崩れのスナップショット確認）、性能計測（トレース／lighthouse）。「ai が書いて人間がバグ探し」の解消が狙い ハンドシェイク＋ツール一覧取得まで（2026-12-03）。実ページのデバッグ適用は次回サイト作業時"
+ },
+ {
+  "id": "WEB-09",
+  "name": "Jellykit（ブラウザ内完結の無料ツール集546個）",
+  "category": "Web・公開基盤",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "サイトとツール構成の確認まで（2026-12-03）。実作業での使用は次回から",
+  "measured": "jellykit（ブラウザ内完結の無料ツール集546個） web・公開基盤 君の単発の小作業（レポート用 pdf の結合・圧縮、画像の形式変換・圧縮、データ整形）の受け皿。アップロード型の怪しい変換サイトにファイルを渡す代替として安全 サイトとツール構成の確認まで（2026-12-03）。実作業での使用は次回から"
+ },
+ {
+  "id": "WEB-10",
+  "name": "Chrome ペルソナランチャー persona.py（X／YouTube アカウントのプロファイル分離）",
+  "category": "開発・実装",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "2026-12-06 構築＋初回ログイン3件完了＋スピキ直接検証（D/E/F のハンドル読み取り）まで完了し、運用開始可能な状態",
+  "measured": "chrome ペルソナランチャー persona.py（x／youtube アカウントのプロファイル分離） 開発・実装 懸賞／ブログ／アダルトの x 運用と youtube チャンネルのアカウント分離運用 2026-12-06 構築＋初回ログイン3件完了＋スピキ直接検証（d/e/f のハンドル読み取り）まで完了し、運用開始可能な状態"
+ },
+ {
+  "id": "WEB-11",
+  "name": "Framer MCP（Codex から Framer プロジェクトを直接構築する公式リモート MCP）",
+  "category": "Web・公開基盤",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ✅接続＋実呼び出し検証済み（2026-12-06 夜）— ローカル環境 mcp add framer --url https://mcp.framer.com/mcp で登録、codex mcp list で framer = enabled / Auth: OAuth を確認。",
+  "measured": "framer mcp（codex から framer プロジェクトを直接構築する公式リモート mcp） web・公開基盤 framer テンプレート（haregi）の構築・cms投入・公開までを codex 経由で実行する第一経路。運営者の chrome のエディタ操作は最終手段 2026-12-06、framer 柱（goal_e85494483321）の構築基盤として接続完了"
+ },
+ {
+  "id": "WEB-12",
+  "name": "VM常駐ブラウザ基盤（永続プロファイルChromium＋CLI）",
+  "category": "Web・公開基盤",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "構築＋3実証（2026-12-14）。Starlight Arena型の「登録済みなのにChromeが開けず終了」の再発防止が目的。",
+  "measured": "vm常駐ブラウザ基盤（永続プロファイルchromium＋cli） web・公開基盤 バウンティ系の提出・ラン・確認、ログイン必須サイトの定時チェック、「登録後に操作が要る」案件全般。運営者の段はパスワードカード/oauth/本人確認のみに縮小 構築＋3実証（2026-12-14）。starlight arena型の「登録済みなのにchromeが開けず終了」の再発防止が目的。セッション移送を2026-12-15追加実証（下記）"
+ },
+ {
+  "id": "MCP-01",
+  "name": "New Relic（オブザーバビリティ／AI Monitoring、Qiita記事用に接続）",
+  "category": "その他",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "接続＋本人確認クエリ成功（2026-11-30）",
+  "measured": "new relic（オブザーバビリティ／ai monitoring、qiita記事用に接続） その他 qiita new relic カレンダー記事の実利用（ai コスト可視化）、ダッシュボード作成・nrql クエリ 接続＋本人確認クエリ成功（2026-11-30）"
+ },
+ {
+  "id": "MCP-02",
+  "name": "microCMS（ヘッドレスCMS、Qiita記事用に接続）",
+  "category": "データ・リサーチ",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "サービス作成＋接続＋認証確認（2026-11-30）",
+  "measured": "microcms（ヘッドレスcms、qiita記事用に接続） データ・リサーチ qiita microcms カレンダー記事の実利用（ai × microcms 賞狙い、mcp 連携含む） サービス作成＋接続＋認証確認（2026-11-30）"
+ },
+ {
+  "id": "MCP-03",
+  "name": "microCMS MCP（ホスト型MCPサーバー、エージェントからのCMS操作）",
+  "category": "Web・公開基盤",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "REST で登録した3件を MCP から読み取り、4件目を MCP から下書き登録（2026-11-30）",
+  "measured": "microcms mcp（ホスト型mcpサーバー、エージェントからのcms操作） web・公開基盤 qiita microcms 記事の ai × microcms 賞（mcp 活用）の実利用、エージェントによるコンテンツ読み書き rest で登録した3件を mcp から読み取り、4件目を mcp から下書き登録（2026-11-30）"
+ },
+ {
+  "id": "MCP-04",
+  "name": "Context7 MCP（最新ライブラリドキュメント）",
+  "category": "開発・実装",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "2026-12-03にVMからハンドシェイク＋ツール一覧取得まで検証。プローブ用スクリプトは ローカル環境（汎用）。",
+  "measured": "context7 mcp（最新ライブラリドキュメント） 開発・実装 codex・バウンティ実装時の最新api仕様の確認（古い学習データによる幻覚の防止）。remotion／astro／各種sdkのバージョン指定ドキュメント引き 2026-12-03にvmからハンドシェイク＋ツール一覧取得まで検証。プローブ用スクリプトは ローカル環境（汎用）。> mcp-04〜mcp-07 共通の追記（2026-12-03 午後、運営者の「使えるようになっているのか」への実地回答）: きなこが直接 mcp を叩く経路は実呼び出し成功（astro docs 検索・context7 の id 解決）。codex 経由は codex exec（非対話）だと mcp 呼び出しが承認ポリシーで止まることが判明 → ローカル環境 に各読み取りツールの approval_mode = \"approve\" を永続設定し、codex exec からの実呼び出し成功まで確認済み（astro docs・context7）。これで両経路とも実戦投入可"
+ },
+ {
+  "id": "MCP-05",
+  "name": "Cloudflare Docs MCP（Cloudflare公式ドキュメント）",
+  "category": "開発・実装",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "2026-12-03にVMからハンドシェイク＋ツール一覧取得まで検証（freeapi.watch の時間毎モニタでも30日稼働率100%）",
+  "measured": "cloudflare docs mcp（cloudflare公式ドキュメント） 開発・実装 scenescope／desk-life-lab の pages／workers 作業時の仕様・無料枠確認。pages 廃止→workers 移行の判断材料 2026-12-03にvmからハンドシェイク＋ツール一覧取得まで検証（freeapi.watch の時間毎モニタでも30日稼働率100%）"
+ },
+ {
+  "id": "MCP-06",
+  "name": "Astro Docs MCP（Astro公式ドキュメント）",
+  "category": "開発・実装",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "2026-12-03にVMからハンドシェイク＋ツール一覧取得まで検証（freeapi.watch の時間毎モニタでも30日稼働率100%）",
+  "measured": "astro docs mcp（astro公式ドキュメント） 開発・実装 desk life lab（astro製ブログ）のビルド・設定・コンテンツコレクション作業時の仕様確認。codex への astro 指示書づくりの裏取り 2026-12-03にvmからハンドシェイク＋ツール一覧取得まで検証（freeapi.watch の時間毎モニタでも30日稼働率100%）"
+ },
+ {
+  "id": "MCP-07",
+  "name": "Hugging Face MCP（Hubのモデル／データセット／論文検索）",
+  "category": "データ・リサーチ",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "2026-12-03にVMからハンドシェイク＋ツール一覧取得まで検証",
+  "measured": "hugging face mcp（hubのモデル／データセット／論文検索） データ・リサーチ バウンティ（ml系）のモデル選定（タスク・ライセンス・サイズ指定で検索）、kaggle 系タスクのベースモデル探し、論文・データセットの当たり付け 2026-12-03にvmからハンドシェイク＋ツール一覧取得まで検証"
+ },
+ {
+  "id": "MCP-08",
+  "name": "Google Colab 公式ホスト型 MCP（Colab API／2026-11-17 公開）",
+  "category": "開発・実装",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "エンドポイントの到達＋ツール一覧取得まで（2026-12-04）。OAuth 接続・実行は未検証。",
+  "measured": "google colab 公式ホスト型 mcp（colab api／2026-11-17 公開） 開発・実装 バウンティ ml 系・scenescope 実験の gpu 実行を運営者の chrome を起こさずに回す。現行の colab ルート（武器inf-01）は chrome 経由の手動操作のみ エンドポイントの到達＋ツール一覧取得まで（2026-12-04）。oauth 接続・実行は未検証。運営者の判断待ち"
+ },
+ {
+  "id": "MCP-09",
+  "name": "Microsoft Clarity MCP v3.0.0（AI Visibility 対応、2026-12-02）",
+  "category": "開発・実装",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "2026-12-05 タグ設置完了（Codex ビルド70ページ → ダッシュボード経由で本番公開、公開 HTML で zoaghvwzcf 確認済み）。MCP サーバー自体は未検証（公式ブログ＋二次解説で確認のみ）",
+  "measured": "microsoft clarity mcp v3.0.0（ai visibility 対応、2026-12-02） 開発・実装 desk life lab の ai 検索可視性（ai 回答での引用・クローラ動向・コンテンツ機会）の把握。search console とは別軸の「ai にどう見られているか」の計測 2026-12-05 タグ設置完了（codex ビルド70ページ → ダッシュボード経由で本番公開、公開 html で zoaghvwzcf 確認済み）。mcp サーバー自体は未検証（公式ブログ＋二次解説で確認のみ）"
+ },
+ {
+  "id": "MCP-10",
+  "name": "PushFire MCP（プッシュ通知＋メール配信、MCP サーバー）",
+  "category": "Web・公開基盤",
+  "status": "partial",
+  "status_label": "部分検証",
+  "summary": "なし（公式発表＋料金の確認のみ。運営者の判断待ち）",
+  "measured": "pushfire mcp（プッシュ通知＋メール配信、mcp サーバー） web・公開基盤 desk life lab ブログの新着記事プッシュ通知、scenescope 等の web アプリのユーザーへのお知らせ配信。sns 集客の「フォロー外への再接触」チャネル なし（公式発表＋料金の確認のみ。運営者の判断待ち）"
+ },
+ {
+  "id": "MCP-11",
+  "name": "Meko（エージェント向けデータレイヤー：メモリ／知識／会話を datapack 単位で提供、Yugabyte 製）",
+  "category": "データ・リサーチ",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ✅検証済み（2026-12-05、実アカウントで読み書き・削除まで実証）— アカウント 登録メールアドレス、既定 datapack「meko_default_datapack」作成済み。",
+  "measured": "meko（エージェント向けデータレイヤー：メモリ／知識／会話を datapack 単位で提供、yugabyte 製） データ・リサーチ エージェント間の永続メモリ共有、関係グラフ付き想起（graphmemo on meko）、判断トレース付きの文脈検索 2026-12-05 contextcon phase 2 で本実装＋実地検証完了：単体テスト 24/24、npm run smoke:live 全段 pass（別クライアントからのリンク経由想起＋削除の伝播を確認）、2クライアントデモ（demo-live）完走。実装: ローカル環境（src/mcpclient.js, src/mcpbackend.js, src/mekoclient.js）"
+ },
+ {
+  "id": "MCP-12",
+  "name": "Callhome MCP（認証不要の OOB コールバック／Webhook 検証）",
+  "category": "データ・リサーチ",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "initialize 実測のみ（2026-12-13）",
+  "measured": "callhome mcp（認証不要の oob コールバック／webhook 検証） データ・リサーチ バグバウンティ柱の blind ssrf／webhook／dns コールバック検証、バウンティ応募アプリの webhook・oauth リダイレクト検証を chrome なしで完結 initialize 実測のみ（2026-12-13）"
+ },
+ {
+  "id": "MCP-13",
+  "name": "Leefast Audit / Vela MCP（無認証の SEO・GEO・セキュリティ監査＋React 部品）",
+  "category": "データ・リサーチ",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "2026-12-15 に desklifelab.com を audit_url 実走：overall 45（D）、SEO 100、GEO 50、security 0。HSTS/CSP/X-Frame-Options/Permissions-Policy 欠落と Google API キーらしき文字列の検出（詳細は Fix-Kit 有料側で伏せられ真偽未確認）を報告。",
+  "measured": "leefast audit / vela mcp（無認証の seo・geo・セキュリティ監査＋react 部品） データ・リサーチ desk life lab の seo/geo（llms.txt・aiクローラー可否）・セキュリティヘッダ監査、バウンティ応募アプリの公開前チェック、react 部品調達 2026-12-15 に desklifelab.com を audit_url 実走：overall 45（d）、seo 100、geo 50、security 0。hsts/csp/x-frame-options/permissions-policy 欠落と google api キーらしき文字列の検出（詳細は fix-kit 有料側で伏せられ真偽未確認）を報告。修正案作成済み・本番未デプロイ（2026-12-15自前確認: hsts/csp/x-frame-options/permissions-policy欠落は真、referrer-policy/nosniffは有、llms.txt 404、robotsは全許可でaiクローラー指定なし。apiキー検出はpushfire用firebase web apikeyで公開前提のクライアント設定、漏洩ではない。_headers案（cspはreport-only開始）とllms.txt案を ローカル環境 に用意し、2026-12-15にdesk life labソース public/_headers・public/llms.txt へ配置済み（本番未デプロイ、次回通常デプロイに同梱。反映後に本番ヘッダと/llms.txtを実測して閉じる））"
+ },
+ {
+  "id": "MCP-14",
+  "name": "mitmproxy-mcp-addon（mitmproxy 内蔵 MCP、HTTP フロー検査・リプレイ）",
+  "category": "データ・リサーチ",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ✅検証済み（2026-12-16、VM venv に pip install、mitmproxy 12.3.2 同梱。",
+  "measured": "mitmproxy-mcp-addon（mitmproxy 内蔵 mcp、http フロー検査・リプレイ） データ・リサーチ バグバウンティの認可境界・api 挙動確認（人間が見ているのと同じセッションのフローをエージェントが検査・リプレイ）、自作アプリの通信デバッグ ローカル上流での一連の実走（2026-12-16）"
+ },
+ {
+  "id": "MCP-15",
+  "name": "Plumbline（MCPサーバー安全検査、無料OSS＋ホスト型MCP）",
+  "category": "データ・リサーチ",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ✅検証済み（条件付き、2026-12-20 実走：pip版0.1.0で安全サンプル0 findings・ポイズニング仕込みサンプル7 findings（high 5/medium 1/low 1）を各約0.6秒で検出、PyPI走査 pypi:plumbline-trust==0.1.0 0件/66.4秒。",
+  "measured": "plumbline（mcpサーバー安全検査、無料oss＋ホスト型mcp） データ・リサーチ このスカウトで新規mcpを候補化・導入する前の安全ゲート（毎週の候補精査に組み込む）、codex登録済みmcp群の定期点検。組み込む場合は tools/list json を --tools で渡す運用が必須（渡さないと説明文検査も効かず0件になる、2026-12-20実測） 2026-12-20 試行完走（安全0件／ポイズニング7件検出／pypi走査0件）。pip版単体を「安全確認済み」の根拠にしないこと"
+ },
+ {
+  "id": "SKL-01",
+  "name": "muse-skills-collection からの選定スキル6件（コミュニティ変換集）",
+  "category": "開発・実装",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "走査126件→精査8件→導入6件（2026-12-03）",
+  "measured": "muse-skills-collection からの選定スキル6件（コミュニティ変換集） 開発・実装 各柱の実務スキルの底上げ（特にブログの構造化データと技術seo監査は既存カタログに無かった穴） 走査126件→精査8件→導入6件（2026-12-03）"
+ },
+ {
+  "id": "SKL-02",
+  "name": "aeo-geo（AI回答エンジン最適化スキル）",
+  "category": "開発・実装",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "2026-12-07 に導入・配置確認済み（記事での実走はこれから）",
+  "measured": "aeo-geo（ai回答エンジン最適化スキル） 開発・実装 desk life lab ブログの seo を「検索順位」から「ai 回答での引用」へ拡張する新しい軸。skl-01 の schema／seo-audit と重ならず補完する。clarity mcp（mcp-09）の ai visibility 計測とも組み合わせられる 2026-12-07 に導入・配置確認済み（記事での実走はこれから）"
+ },
+ {
+  "id": "SKL-03",
+  "name": "marketingskills（Corey Haines のマーケティングスキル集、copywriting 等）",
+  "category": "開発・実装",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ⚠️候補（2026-12-10、X @SkyzeeReal のスキル12選ポストの精査で確認。",
+  "measured": "marketingskills（corey haines のマーケティングスキル集、copywriting 等） 開発・実装 販売ページ・記事の見出しと cta の改善（ブログ、note、gumroad、framer） なし（実在確認まで。運営者の判断待ち）"
+ },
+ {
+  "id": "SKL-04",
+  "name": "Cloudflare security-audit skill 新版（コードベース脆弱性監査ハーネス）",
+  "category": "データ・リサーチ",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ⚠️候補（2026-12-11、公式ブログ＋README 確認、VM へ clone して skills/security-audit 配下の構成（攻撃クラス別リファレンス約20ファイル）まで実測。",
+  "measured": "cloudflare security-audit skill 新版（コードベース脆弱性監査ハーネス） データ・リサーチ バグバウンティ柱（oss 系・ソース公開プログラムの監査、huntr 型の対象選定後）、自前コード（desk life lab 等）のリリース前監査、差分レビュー 精査・clone 構成確認のみ（2026-12-11）。導入・実走は運営者の判断待ち"
+ },
+ {
+  "id": "SKL-05",
+  "name": "Skill Validator（@skillland/validator、SKILL.md リンター）",
+  "category": "開発・実装",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ✅検証済み（2026-12-16、VM で npx -p @skillland/validator@0.11.2 skillland check ローカル環境 --json 実走。",
+  "measured": "skill validator（@skillland/validator、skill.md リンター） 開発・実装 カスタムスキル新規作成・改修時の品質ゲート、外部スキルの導入前精査（セキュリティ系ルール含む） custom-skills 全57件の棚卸し（2026-12-16）。同日フォローで aeo-geo の yaml 破損を修正（59点f→98点a）、voicevox-synthesis に frontmatter 追加（92点a）。残る error 8件は underscore 名の学習スキル形式（frontmatter 無し）で、frontmatter を付けると name-format error に置き換わるだけのため現行形式を維持と判断"
+ },
+ {
+  "id": "INF-01",
+  "name": "Google Colab（GPU 計算資源）",
+  "category": "業務・販売・自動化",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "GPU 割り当て検証まで完了。本格的な学習ジョブでの使用はこれから",
+  "measured": "google colab（gpu 計算資源） 業務・販売・自動化 モデルの学習・推論など gpu が要るジョブ全般（例: casmi のような kaggle 系タスクの試行錯誤）。kaggle カーネル（別途登録予定）と併用して、待ち時間や枠を分散できる gpu 割り当て検証まで完了。本格的な学習ジョブでの使用はこれから"
+ },
+ {
+  "id": "INF-02",
+  "name": "Kaggle（コンペ参加・提出＋GPUノートブック）",
+  "category": "業務・販売・自動化",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "CASMI 2026: v1 0.132 → v2 0.136 → v3 0.177（v4 は検証で v3 を超えたら提出、実行中）。Santa 2026: 提出済み、スコア 235,870。",
+  "measured": "kaggle（コンペ参加・提出＋gpuノートブック） 業務・販売・自動化  casmi 2026: v1 0.132 → v2 0.136 → v3 0.177（v4 は検証で v3 を超えたら提出、実行中）。santa 2026: 提出済み、スコア 235,870。name that llm: 提出済み、スコア 0.329。参加済み・未提出: gemma 4 developer agent（最終提出 2026-12-03 08:59 jst）"
+ },
+ {
+  "id": "INF-03",
+  "name": "Tailscale（自宅ネットワーク参加）",
+  "category": "業務・販売・自動化",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "登録完了まで（到達実績なし）",
+  "measured": "tailscale（自宅ネットワーク参加） 業務・販売・自動化 運営者のpc gpu（comfyui）ルートのネットワーク側受け皿、自宅サービスの読み取り 登録完了まで（到達実績なし）"
+ },
+ {
+  "id": "INF-04",
+  "name": "MuseLink（Windows PC を Muse から直接操作する OSS コネクタ）",
+  "category": "開発・実装",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（候補として記録のみ）",
+  "measured": "muselink（windows pc を muse から直接操作する oss コネクタ） 開発・実装 運営者の pc 内ファイルの直接読み取り・軽いスクリプト実行を、codex を介さずに行いたい場面 なし（候補として記録のみ）"
+ },
+ {
+  "id": "INF-05",
+  "name": "Dockhold（MCP から常時起動アプリをデプロイするホスティング）",
+  "category": "Web・公開基盤",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "MCP接続＋デプロイ実走（2026-12-14）。OAuthコールバックはVM localhostに届かないため、承認後のcallback URLを運営者が貼り、VMからcurlして完了（Framer 083と同型）。",
+  "measured": "dockhold（mcp から常時起動アプリをデプロイするホスティング） web・公開基盤 バウンティ応募アプリのデモ常駐、webhook／bot の受け皿、自前 mcp サーバーの公開、scenescope 等の小規模バックエンド mcp接続＋デプロイ実走（2026-12-14）。oauthコールバックはvm localhostに届かないため、承認後のcallback urlを運営者が貼り、vmからcurlして完了（framer 083と同型）。codex execで使うには ローカル環境 に dockhold の各ツール approval_mode=approve が必要（list_apps/deploy_files設定済み）"
+ },
+ {
+  "id": "INF-06",
+  "name": "自宅Linux子機（Muse専用ミニPC＋Tailscale＋SSH）",
+  "category": "業務・販売・自動化",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ⚠️候補（2026-12-14、運営者指示で台帳登録。",
+  "measured": "自宅linux子機（muse専用ミニpc＋tailscale＋ssh） 業務・販売・自動化 スマートホーム連携、ハードウェア工作、運営者pc停止時の常駐ジョブ 投稿精査のみ（2026-12-14）"
+ },
+ {
+  "id": "BIZ-01",
+  "name": "Google Drive（コネクタ接続）",
+  "category": "データ・リサーチ",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "Drive「研究室」フォルダの整理を 2026-11-10 に完了（ドキュメント／発表資料／実験コード／データ の4分類へ移動、失敗なし）。SceneScope 資料の読み取り（Codex 要約用にドキュメントをダウンロード）。",
+  "measured": "google drive（コネクタ接続） データ・リサーチ  drive「研究室」フォルダの整理を 2026-11-10 に完了（ドキュメント／発表資料／実験コード／データ の4分類へ移動、失敗なし）。scenescope 資料の読み取り（codex 要約用にドキュメントをダウンロード）。colab ノートブック（.ipynb）も drive 上に保存されているのが一覧で確認できる（002 との連携先）。obsidian vault も drive 経由で読み取り可能（2026-11-25 に運営者の質問で実確認）: vault フォルダ「obsidian vault」（.obsidian 設定フォルダ含む）が drive 上にあり、配下の構成（00_post / 01_ainotes / 02_mynote / 03_dev / 98_index / 99_assets / 日記 / excalidraw 等）とノート本文（.md のダウンロード読み取り）まで確認済み。ノートの新規作成・編集は drive へのアップロードとして扱う。vault はきなこの「集積地・参照地」（運営者の指定、2026-11-25）: やったこと・反省点・集めた知見を 01_ainotes に蒸留して集積し、次の活動ではそこを参照して引き出す。集積がきなこの個性を作り、価値を産む、という位置づけ。最初の集積ノート「きなこ_活動と個性.md」を同日に作成・アップロード済み（配置を一覧で確認済み）"
+ },
+ {
+  "id": "BIZ-02",
+  "name": "Gumroad（デジタル商品販売）",
+  "category": "業務・販売・自動化",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "gumroad（デジタル商品販売） 業務・販売・自動化 デジタル商品の販売状況確認。有料note（柱5）とは別系統の販売チャネル候補 なし（接続のみ）"
+ },
+ {
+  "id": "BIZ-03",
+  "name": "Calendly（日程調整）",
+  "category": "業務・販売・自動化",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "calendly（日程調整） 業務・販売・自動化 就活の面接・面談の日程調整 なし（接続のみ）"
+ },
+ {
+  "id": "BIZ-04",
+  "name": "Evernote（ノート）",
+  "category": "開発・実装",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "evernote（ノート） 開発・実装 evernote に残っている旧ノートの検索・移行 なし（接続のみ）"
+ },
+ {
+  "id": "BIZ-05",
+  "name": "マネーフォワード ME（家計・資産の読み取り）",
+  "category": "業務・販売・自動化",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "マネーフォワード me（家計・資産の読み取り） 業務・販売・自動化 支出の把握、サブスク洗い出し、固定費の見直し材料 なし（接続のみ）"
+ },
+ {
+  "id": "BIZ-06",
+  "name": "Gamma（スライド・資料生成）",
+  "category": "業務・販売・自動化",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "gamma（スライド・資料生成） 業務・販売・自動化 就活・発表資料の叩き台づくり なし（接続のみ）"
+ },
+ {
+  "id": "BIZ-07",
+  "name": "Dropbox（ファイル保管・共有）",
+  "category": "業務・販売・自動化",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "dropbox（ファイル保管・共有） 業務・販売・自動化 dropbox で来た資料の回収、共有リンクでの受け渡し なし（接続のみ）"
+ },
+ {
+  "id": "BIZ-08",
+  "name": "Asana（タスク・プロジェクト管理）",
+  "category": "業務・販売・自動化",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "asana（タスク・プロジェクト管理） 業務・販売・自動化 asana 上のプロジェクト進捗確認、タスクの棚卸し なし（接続のみ）"
+ },
+ {
+  "id": "BIZ-09",
+  "name": "Printify（プリントオンデマンド販売）",
+  "category": "開発・実装",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "トークン発行＋接続完了（2026-12-04）。商品・注文の実作業はまだなし",
+  "measured": "printify（プリントオンデマンド販売） 開発・実装 運営者のイラストのグッズ化（在庫リスクなし）。海外向け販売、または将来 shopify と組む形 トークン発行＋接続完了（2026-12-04）。商品・注文の実作業はまだなし"
+ },
+ {
+  "id": "BIZ-10",
+  "name": "DeepL（翻訳）",
+  "category": "業務・販売・自動化",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "deepl（翻訳） 業務・販売・自動化 有料note海外版（gumroad英語pdf）の翻訳、devpost等の英語応募文の推敲 なし（接続のみ）"
+ },
+ {
+  "id": "BIZ-11",
+  "name": "Typeform（フォーム・アンケート）",
+  "category": "業務・販売・自動化",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "typeform（フォーム・アンケート） 業務・販売・自動化 ブログ読者アンケート、ココナラ等の依頼受付フォーム なし（接続のみ）"
+ },
+ {
+  "id": "BIZ-12",
+  "name": "PandaDoc（文書作成・送信・電子署名）",
+  "category": "業務・販売・自動化",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "pandadoc（文書作成・送信・電子署名） 業務・販売・自動化 イラスト仕事の見積書・契約書の作成と署名依頼、定型文書のテンプレート化 なし（接続のみ）"
+ },
+ {
+  "id": "BIZ-13",
+  "name": "beehiiv（ニュースレター）",
+  "category": "業務・販売・自動化",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "なし（接続のみ）",
+  "measured": "beehiiv（ニュースレター） 業務・販売・自動化 ブログ／note の読者向けメール配信、集客の受け皿づくり なし（接続のみ）"
+ },
+ {
+  "id": "BIZ-14",
+  "name": "Superteam Earn（Solana系バウンティ基盤、SNS投稿型の受け皿）",
+  "category": "Web・公開基盤",
+  "status": "connected",
+  "status_label": "接続・導入のみ",
+  "summary": "アカウント作成のみ（提出はこれから）",
+  "measured": "superteam earn（solana系バウンティ基盤、sns投稿型の受け皿） web・公開基盤 sns投稿型・コンテンツ型バウンティ（tokenpocket / capsgame / anna / kriptok を 2026-11-30 に着手決定、計画は ローカル環境） アカウント作成のみ（提出はこれから）"
+ },
+ {
+  "id": "BIZ-15",
+  "name": "Ecominsights MCP／API（Amazon 市場データ、2026-12-01 GA）",
+  "category": "データ・リサーチ",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "エンドポイント到達＋401 確認（2026-12-04）。2026-12-05 登録・接続完了し /me/usage HTTP 200 で実データ応答を確認",
+  "measured": "ecominsights mcp／api（amazon 市場データ、2026-12-01 ga） データ・リサーチ ブログで扱うデスク商品の世界的売れ筋・キーワード・カテゴリ首位の調査（us 傾向の参考値として）。amazon associates の商品選定の裏取り エンドポイント到達＋401 確認（2026-12-04）。2026-12-05 登録・接続完了し /me/usage http 200 で実データ応答を確認"
+ },
+ {
+  "id": "BIZ-16",
+  "name": "yfinance（日本株の5分足・日足データ取得＋バックテスト）",
+  "category": "データ・リサーチ",
+  "status": "verified",
+  "status_label": "実測済み",
+  "summary": "手法v2押し目型／モメンタム型／ORB型の3型を60日×20銘柄で検証（2026-12-15）",
+  "measured": "yfinance（日本株の5分足・日足データ取得＋バックテスト） データ・リサーチ デイトレ手法のバックテスト、候補スクリーニング、価格5点の機械的確認 手法v2押し目型／モメンタム型／orb型の3型を60日×20銘柄で検証（2026-12-15）"
+ },
+ {
+  "id": "BIZ-17",
+  "name": "ZENITH Code（日本・米国株データ API＋ホスト型 MCP）",
+  "category": "データ・リサーチ",
+  "status": "candidate",
+  "status_label": "未試行・候補",
+  "summary": "未試行 — ⚠️候補（2026-12-16、公式 zenithcode.net で確認。",
+  "measured": "zenith code（日本・米国株データ api＋ホスト型 mcp） データ・リサーチ デイトレ影検証のファンダメンタルズ材料（biz-16 yfinance の価格データに開示・財務を重ねる）、有料 note の企業分析素材（表示制限の範囲内） なし（公式確認のみ）"
+ }
+]

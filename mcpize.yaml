@@ -1,0 +1,18 @@
+version: 1
+name: tool-arsenal-mcp
+description: |
+  A measured catalog of 129 AI tools, actually used and verified by one
+  operator. Search by keyword/category/verification status, and read the
+  hands-on measured notes (results, caveats, numbers) for each tool.
+runtime: python
+entry: server.py
+build:
+  install: "true"
+startCommand:
+  type: http
+  # ARSENAL_FREE_CALLS=-1 turns local metering off: MCPize handles
+  # subscription billing/quota at the gateway, so the server must not
+  # also paywall subscribers.
+  command: ARSENAL_FREE_CALLS=-1 python3 server.py --http
+# Pricing is configured in the MCPize Dashboard (official docs), not here:
+# subscription $5/mo (platform minimum), publisher keeps 80%.
